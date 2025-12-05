@@ -23,7 +23,7 @@ We leverage this response in a device that uses a ruck to pass a droplet along a
 
 [*Controlling droplets at the tips of fibers*, Phys. Rev. Fluids **10**, 073602 (2025)](https://journals.aps.org/prfluids/abstract/10.1103/43cy-32wf)
 
-## <a name="curvatureprop"></a> Shape-shift and surf: Propulsion via bending
+## <a name="curvatureprop"></a> Propulsion using curvature
 <figure style="text-align: center;">
   <div style="display: flex; justify-content: center; gap: 20px;">
     <video width="400" height="300" autoplay loop muted playsinline>
@@ -47,5 +47,6 @@ Further, the umbilic couples the surfer’s rotational and translational motions
 an external torque is applied.
 The neighborhood of umbilics are, therefore, ideal launchpads from which the surfer can deliver itself to desired locations on a surface by controlling its geometry.
 
+[*Shape-shift and surf: Propulsion via bending* (under preparation)]()
 ## <a name="origami"></a> "Holey" Origami
 
