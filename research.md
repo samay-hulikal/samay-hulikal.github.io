@@ -47,5 +47,5 @@ Further, the umbilic couples the surfer’s rotational and translational motions
 an external torque is applied.
 The neighborhood of umbilics are, therefore, ideal launchpads from which the surfer can deliver itself to desired locations on a surface by controlling its geometry.
 
-## <a name="origami"></a> Holey Origami
+## <a name="origami"></a> "Holey" Origami
 
